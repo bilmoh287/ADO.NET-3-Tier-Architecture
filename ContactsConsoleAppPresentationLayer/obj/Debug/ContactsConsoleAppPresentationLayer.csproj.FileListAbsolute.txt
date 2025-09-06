@@ -1,0 +1,12 @@
+C:\Users\bilmo\source\repos\ContactsConsoleAppPresentationLayer\bin\Debug\ContactsConsoleAppPresentationLayer.exe.config
+C:\Users\bilmo\source\repos\ContactsConsoleAppPresentationLayer\bin\Debug\ContactsConsoleAppPresentationLayer.exe
+C:\Users\bilmo\source\repos\ContactsConsoleAppPresentationLayer\bin\Debug\ContactsConsoleAppPresentationLayer.pdb
+C:\Users\bilmo\source\repos\ContactsConsoleAppPresentationLayer\bin\Debug\ContactsBusinessLayer.dll
+C:\Users\bilmo\source\repos\ContactsConsoleAppPresentationLayer\bin\Debug\ContactsDataAccessLayer.dll
+C:\Users\bilmo\source\repos\ContactsConsoleAppPresentationLayer\bin\Debug\ContactsBusinessLayer.pdb
+C:\Users\bilmo\source\repos\ContactsConsoleAppPresentationLayer\bin\Debug\ContactsDataAccessLayer.pdb
+C:\Users\bilmo\source\repos\ContactsConsoleAppPresentationLayer\obj\Debug\ContactsConsoleAppPresentationLayer.csproj.AssemblyReference.cache
+C:\Users\bilmo\source\repos\ContactsConsoleAppPresentationLayer\obj\Debug\ContactsConsoleAppPresentationLayer.csproj.CoreCompileInputs.cache
+C:\Users\bilmo\source\repos\ContactsConsoleAppPresentationLayer\obj\Debug\Contacts.4C8BCFD4.Up2Date
+C:\Users\bilmo\source\repos\ContactsConsoleAppPresentationLayer\obj\Debug\ContactsConsoleAppPresentationLayer.exe
+C:\Users\bilmo\source\repos\ContactsConsoleAppPresentationLayer\obj\Debug\ContactsConsoleAppPresentationLayer.pdb
